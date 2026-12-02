@@ -4,7 +4,7 @@ import fs from 'node:fs';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
 const D = new URL('.', import.meta.url).pathname;
-const LIVE = process.env.APP_URL ?? 'https://bin-verdict.vercel.app/';
+const LIVE = process.env.APP_URL ?? 'https://bin-verdict.netlify.app/';
 fs.rmSync(D + 'raw', { recursive: true, force: true });
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true });
 const ctxStart = Date.now();

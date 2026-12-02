@@ -59,7 +59,7 @@ JavaScript, Node.js, HTML, CSS, transformers.js, ONNX Runtime Web, MiniLM-L6-v2,
 
 ## Links
 - Public repository: https://github.com/rishabhcli/bin-verdict
-- Live demo: https://bin-verdict.vercel.app
+- Live demo: https://bin-verdict.netlify.app
 - Demo video: the YouTube link added when the video is uploaded (the video file is `arbiter-demo.mp4`)
 
 ## Image gallery (in this order)

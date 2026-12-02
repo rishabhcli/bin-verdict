@@ -2,7 +2,7 @@
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
-const url = process.argv[2] ?? 'https://bin-verdict.vercel.app/';
+const url = process.argv[2] ?? 'https://bin-verdict.netlify.app/';
 const out = process.argv[3] ?? 'docs';
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, headless: true });
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
